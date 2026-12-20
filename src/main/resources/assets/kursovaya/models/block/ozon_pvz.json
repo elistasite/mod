@@ -1,0 +1,2 @@
+{ "parent": "minecraft:block/cube_bottom_top",
+  "textures": { "top": "kursovaya:block/ozon_pvz_top", "bottom": "kursovaya:block/ozon_pvz_top", "side": "kursovaya:block/ozon_pvz_side" } }

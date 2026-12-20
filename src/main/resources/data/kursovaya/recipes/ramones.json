@@ -1,0 +1,4 @@
+{ "type": "minecraft:crafting_shaped",
+  "pattern": [ "W W", "L L" ],
+  "key": { "W": {"item":"minecraft:white_wool"}, "L": {"item":"minecraft:leather"} },
+  "result": { "item": "kursovaya:ramones" } }

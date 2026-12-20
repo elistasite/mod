@@ -1,0 +1,4 @@
+{ "type": "minecraft:crafting_shaped",
+  "pattern": [ "PPP", "PCP", "PPP" ],
+  "key": { "P": {"item":"minecraft:paper"}, "C": {"item":"minecraft:chest"} },
+  "result": { "item": "kursovaya:ozon_pvz" } }
